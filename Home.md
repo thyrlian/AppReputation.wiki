@@ -5,3 +5,6 @@ Welcome to the AppReputation wiki!
 
 ## Quick Links
 * [Q & A](https://github.com/thyrlian/AppReputation/wiki/Why-Why-Why)
+* About Stores
+    * [Apple App Store](https://github.com/thyrlian/AppReputation/wiki/Apple-App-Store)
+    * [Google Play](https://github.com/thyrlian/AppReputation/wiki/Google-Play)
