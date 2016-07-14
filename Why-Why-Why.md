@@ -11,4 +11,4 @@ No why, I want it that way ヾ(｀ε´)ﾉ
 
 * **Q**: Any restriction?
 
-  **A**: Sorry but unfortunately yes.  There are always quota limits on free services.  It's your job to use it wisely, don't ask me :P
+  **A**: Sorry but unfortunately yes.  There are always quota limits on free services.  It's your job to use it wisely, don't ask me, I'm also a consumer :P
