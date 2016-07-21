@@ -4,8 +4,8 @@
 
 * **Q**: Is it any good?
 
-  **A**: Believe me, I've tried some other 3rd party paid services, they are expensive, unknown update frequency, inaccurate data.  While mine doesn't have any of these issues.
+  **A**: Believe me, I've tried some other 3rd party paid services, they are expensive, and with unknown update frequency, inaccurate data.  While this one doesn't have any of above issues.
 
 * **Q**: Any restriction?
 
-  **A**: Sorry but unfortunately yes.  There are always quota limits on free services.  It's your job to use it wisely, don't ask me, I'm also a consumer :P
+  **A**: Please use it wisely.
